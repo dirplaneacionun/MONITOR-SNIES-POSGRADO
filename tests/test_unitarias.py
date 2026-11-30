@@ -1335,7 +1335,7 @@ class TestFlujosDeTrabajo(unittest.TestCase):
             self.assertEqual(texto.count(f'"{ruta}"'), 2, f"{ruta} debe disparar la prueba en pull_request y en push")
 
     def test_el_flujo_semanal_no_depende_de_la_prueba_del_dashboard(self):
-        semanal = (self.RAIZ / "snies_posgrado_daily.yml").read_text(encoding="utf-8")
+        semanal = (self.RAIZ / "snies_posgrado_weekly.yml").read_text(encoding="utf-8")
         self.assertNotIn("e2e_dashboard", semanal)           # la actualización semanal solo ejecuta las pruebas unitarias
 
 
@@ -1635,7 +1635,7 @@ class TestPosgrado(unittest.TestCase):
 
     def test_flujo_semanal_programado_por_cron_job(self):
         flujos = Path(__file__).resolve().parent.parent / ".github" / "workflows"
-        semanal = (flujos / "snies_posgrado_daily.yml").read_text(encoding="utf-8")   # cron-job.org lo invoca por este nombre
+        semanal = (flujos / "snies_posgrado_weekly.yml").read_text(encoding="utf-8")   # cron-job.org lo invoca por este nombre
         self.assertIn("python Scripts/run_snies.py", semanal)
         self.assertNotIn("schedule:", semanal)
         # Nunca corre a la vez que la reclasificación: ambos escriben datos
