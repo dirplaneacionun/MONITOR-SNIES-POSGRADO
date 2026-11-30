@@ -141,7 +141,7 @@ En `Settings → Pages` del repositorio: **Source** = *Deploy from a branch*; **
 
 ### 6.1 Ejecución automatizada
 
-El flujo **SNIES Monitor Posgrado** (`.github/workflows/snies_posgrado_daily.yml`) se activa mediante la API de GitHub (`workflow_dispatch`), invocada por un servicio externo de programación (cron-job.org) con un *token* de acceso de GitHub que **no está restringido a este repositorio** (su alcance es más amplio: puede usarse en otros repositorios a los que tenga acceso su titular) y que debe permitir ejecutar flujos de Actions en este. La herramienta está diseñada para una ejecución semanal, cuya frecuencia y hora se administran en ese servicio. También puede ejecutarse manualmente desde `Actions → SNIES Monitor Posgrado → Run workflow`, con dos opciones:
+El flujo **SNIES Monitor Posgrado** (`.github/workflows/snies_posgrado_weekly.yml`) se activa mediante la API de GitHub (`workflow_dispatch`), invocada por un servicio externo de programación (cron-job.org) con un *token* de acceso de GitHub que **no está restringido a este repositorio** (su alcance es más amplio: puede usarse en otros repositorios a los que tenga acceso su titular) y que debe permitir ejecutar flujos de Actions en este. La herramienta está diseñada para una ejecución semanal, cuya frecuencia y hora se administran en ese servicio. También puede ejecutarse manualmente desde `Actions → SNIES Monitor Posgrado → Run workflow`, con dos opciones:
 
 | Opción | Valor por defecto | Efecto |
 |---|---|---|
@@ -156,7 +156,7 @@ El flujo no se programa dentro de GitHub: lo dispara un trabajo de [cron-job.org
 |---|---|
 | **Propósito** | Iniciar cada semana el flujo **SNIES Monitor Posgrado** (`workflow_dispatch`) sin intervención manual: descarga del reporte del SNIES, detección de novedades, actualización del Dashboard y envío del correo. |
 | **Periodicidad** | Una vez por semana, los **jueves a las 8:00** (hora de Colombia, zona `America/Bogota`). Expresión crontab: `0 8 * * 4`. |
-| **Funcionamiento** | A la hora indicada el servicio envía una solicitud `POST` a la API de GitHub (`.../actions/workflows/snies_posgrado_daily.yml/dispatches`) con el cuerpo `{"ref": "main"}`. GitHub responde sin contenido (`204`) y pone el flujo en cola sobre la rama `main`; el servicio espera hasta 30 segundos la respuesta y la guarda en su historial, pero no espera a que el flujo termine (su resultado se consulta en `Actions`). |
+| **Funcionamiento** | A la hora indicada el servicio envía una solicitud `POST` a la API de GitHub (`.../actions/workflows/snies_posgrado_weekly.yml/dispatches`) con el cuerpo `{"ref": "main"}`. GitHub responde sin contenido (`204`) y pone el flujo en cola sobre la rama `main`; el servicio espera hasta 30 segundos la respuesta y la guarda en su historial, pero no espera a que el flujo termine (su resultado se consulta en `Actions`). |
 | **Autenticación** | Encabezado `Authorization` con un *token* de acceso de GitHub que no está restringido a este repositorio; se guarda solo en el servicio de programación y nunca en el repositorio. |
 | **Notificaciones** | El servicio avisa por todos los canales cuando la solicitud falla (desde el primer fallo), cuando vuelve a tener éxito tras fallar y cuando el trabajo se deshabilita por demasiados fallos. |
 
@@ -172,7 +172,7 @@ Configuración exportada del trabajo (el valor de `Authorization` se omite):
 -H "X-GitHub-Api-Version: 2022-11-28" \
 -d "{\"ref\": \"main\"}" \
 -m 30 \
-https://api.github.com/repos/dirplaneacionun/MONITOR-SNIES-POSGRADO/actions/workflows/snies_posgrado_daily.yml/dispatches \
+https://api.github.com/repos/dirplaneacionun/MONITOR-SNIES-POSGRADO/actions/workflows/snies_posgrado_weekly.yml/dispatches \
 > /dev/null
 ```
 
@@ -236,7 +236,7 @@ MONITOR-SNIES-POSGRADO/
 ├── .github/
 │   ├── dependabot.yml                  Actualización de dependencias (Python, acciones y librerías del Dashboard)
 │   └── workflows/
-│       ├── snies_posgrado_daily.yml    Flujo semanal: pruebas, ejecución, publicación
+│       ├── snies_posgrado_weekly.yml   Flujo semanal: pruebas, ejecución, publicación
 │       ├── reclasificar.yml            Reclasificación de divisiones (manual)
 │       └── pruebas_dashboard.yml       Pruebas unitarias y de punta a punta del Dashboard
 ├── Historico/                          Histórico de programas activos (un Parquet por año)
