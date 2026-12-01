@@ -245301,8 +245301,8 @@
   },
   "108521": {
     "division": "CIENCIAS BASICAS",
-    "origen": "HISTORICO",
-    "detalle": null,
+    "origen": "OVERRIDE",
+    "detalle": "maestria en mitigacion y adaptacion al cambio climatico",
     "fecha": null,
     "nombre": "maestria en mitigacion y adaptacion al cambio climatico",
     "nombres": {
@@ -680710,15 +680710,71 @@
     "fecha": "2026-11-23",
     "nombre": "especializacion en intervencion psicosocial"
   },
+  "119943": {
+    "division": "ESCUELA DE NEGOCIOS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en compliance",
+    "fecha": "2026-12-01",
+    "nombre": "especializacion en compliance"
+  },
+  "119924": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en inteligencia analitica para la toma de decisiones",
+    "fecha": "2026-12-01",
+    "nombre": "maestria en inteligencia analitica para la toma de decisiones"
+  },
+  "119675": {
+    "division": "CIENCIAS BASICAS",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en mitigacion y adaptacion al cambio climatico",
+    "fecha": "2026-12-01",
+    "nombre": "maestria en mitigacion y adaptacion al cambio climatico"
+  },
+  "119741": {
+    "division": "ESCUELA DE NEGOCIOS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en auditoria internacional y compliance",
+    "fecha": "2026-12-01",
+    "nombre": "especializacion en auditoria internacional y compliance"
+  },
+  "119910": {
+    "division": "HUMANIDADES, ARTES Y CIENCIAS SOCIALES",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en periodismo de datos",
+    "fecha": "2026-12-01",
+    "nombre": "maestria en periodismo de datos"
+  },
+  "119938": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en inteligencia de negocios",
+    "fecha": "2026-12-01",
+    "nombre": "especializacion en inteligencia de negocios"
+  },
+  "119937": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en inteligencia de negocios",
+    "fecha": "2026-12-01",
+    "nombre": "especializacion en inteligencia de negocios"
+  },
+  "119837": {
+    "division": "HUMANIDADES, ARTES Y CIENCIAS SOCIALES",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en practicas corporales expandidas",
+    "fecha": "2026-12-01",
+    "nombre": "especializacion en practicas corporales expandidas"
+  },
   "_meta": {
-    "count": 32213,
+    "count": 32221,
     "formato": 4,
     "registro_nombres": true,
     "origenes": {
       "PROGRAMAS_UN": 357,
-      "OVERRIDE": 12814,
-      "HISTORICO": 19042
+      "OVERRIDE": 12823,
+      "HISTORICO": 19041
     },
-    "diccionario": "42d432012300"
+    "diccionario": "c5d2e25a197f"
   }
 }

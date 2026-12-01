@@ -1,0 +1,287 @@
+2026-12-01 00:28:27 [INFO] MONITOR SNIES POSGRADO · Ejecución del 2026-12-01
+2026-12-01 00:28:27 [INFO] Log consolidado: Logs/monitor_2026-12-01_00-28-27.log
+2026-12-01 00:28:27 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:28:27 [INFO] 1. DESCARGA DEL REPORTE SNIES
+2026-12-01 00:28:27 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:28:29 [INFO]   Abriendo el portal SNIES...
+2026-12-01 00:28:39 [INFO]   Aplicando filtros...
+2026-12-01 00:28:39 [INFO]   Filtro 'Activo' → input#formFiltro:j_idt33:1
+2026-12-01 00:28:42 [INFO]   Filtro 'Activo (' → input#formFiltro:j_idt65:1
+2026-12-01 00:28:46 [INFO]   Filtro 'Posgrado (' → input#formFiltro:j_idt102:2
+2026-12-01 00:28:52 [INFO]   Solicitando descarga...
+2026-12-01 00:29:02 [INFO]   Descarga completada en 5s.
+2026-12-01 00:29:02 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:02 [INFO] 2. NORMALIZACION (ETL-PROGRAMAS-SNIES)
+2026-12-01 00:29:02 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:09 [INFO]   Log de la herramienta: Scripts/ETL-PROGRAMAS-SNIES/Logs/etl_2026-12-01_05-29-03.log
+2026-12-01 00:29:09 [INFO]   ┌─ inicio del log de NORMALIZACION (ETL-PROGRAMAS-SNIES)
+2026-12-01 05:29:03  INFO     Inicio — modo: normal · --strict: no · --force: no · --file: todos · --verbose: no · Python 3.14.10 · pandas 3.1.1
+2026-12-01 05:29:03  INFO     Log de esta ejecución: ~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/ETL-PROGRAMAS-SNIES/Logs/etl_2026-12-01_05-29-03.log
+2026-12-01 05:29:03  INFO     Archivo(s) a procesar: ['Programas.xlsx']
+2026-12-01 05:29:03  INFO     ── Procesando 'Programas.xlsx' ──
+2026-12-01 05:29:03  INFO     Hoja seleccionada: 'Programas'. Hojas descartadas: ['Cobertura convenios', 'Cobertura'].
+2026-12-01 05:29:05  INFO     9,118 fila(s) × 39 columna(s) leídas de la hoja 'Programas'.
+2026-12-01 05:29:05  INFO     1 celda(s) con formato de fecha y serial menor que 1 releída(s) con openpyxl.
+2026-12-01 05:29:05  INFO     Filas no válidas eliminadas del final: 2.
+2026-12-01 05:29:05  INFO     Headers renombrados: 20.
+2026-12-01 05:29:05  WARNING  FECHA_DE_RESOLUCION: 1 valor(es) fuera del rango plausible (01/01/1950 a 01/12/2026), se conservan sin cambios: 29/12/1899 (fila 383, SNIES 91335).
+2026-12-01 05:29:05  INFO     Tipos validados: 13 de 13 columna(s). Convertidas desde texto: CODIGO_INSTITUCION_PADRE (entero), CODIGO_INSTITUCION (entero), REGISTRO_UNICO (entero), VIGENCIA_AÑOS (número), VIGENCIA_TRANSITORIA (fecha).
+2026-12-01 05:29:05  INFO     Columnas excluidas de normalización de valores: 14.
+2026-12-01 05:29:05  INFO     Valores normalizados: 175,758 celda(s) modificada(s) en 22 de 25 columna(s).
+2026-12-01 05:29:05  INFO     Creando 'Programas.xlsx'...
+2026-12-01 05:29:09  INFO     Verificación OK — 39 columna(s) y 9,116 fila(s) confirmadas en 'Programas.xlsx'.
+2026-12-01 05:29:09  INFO     Escrito: ~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/ETL-PROGRAMAS-SNIES/Salidas/Programas.xlsx
+2026-12-01 05:29:09  INFO     Reemplazando 'Revision Programas.xlsx'...
+2026-12-01 05:29:09  INFO     Verificación OK — 42 columna(s) y 0 fila(s) confirmadas en 'Revision Programas.xlsx'.
+2026-12-01 05:29:09  INFO     Escrito: ~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/ETL-PROGRAMAS-SNIES/Revision/Revision Programas.xlsx
+2026-12-01 05:29:09  INFO     Resumen de 'Programas.xlsx':
+    Filas exportadas       9,116
+    Columnas exportadas    39
+    Headers renombrados    20
+    Celdas normalizadas    175,758
+    Tipos validados        13 de 13
+    Tipos convertidos      CODIGO_INSTITUCION_PADRE (entero), CODIGO_INSTITUCION (entero), REGISTRO_UNICO (entero), VIGENCIA_AÑOS (número), VIGENCIA_TRANSITORIA (fecha)
+    Alertas de validación  1
+    Archivo de salida      ~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/ETL-PROGRAMAS-SNIES/Salidas/Programas.xlsx
+    Tamaño                 1.37 MB
+    Archivo de revisión    ~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/ETL-PROGRAMAS-SNIES/Revision/Revision Programas.xlsx (0 fila(s))
+    Tiempo transcurrido    6.35s
+2026-12-01 05:29:09  WARNING  Resultado: PROCESO COMPLETADO CON ALERTAS.
+2026-12-01 05:29:09  INFO     Fin de la ejecución — código de salida: 0.
+  └─ fin del log de NORMALIZACION (ETL-PROGRAMAS-SNIES)
+2026-12-01 00:29:09 [INFO]   NORMALIZACION (ETL-PROGRAMAS-SNIES) completado en 7.1s.
+2026-12-01 00:29:09 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:09 [INFO] 3. CLASIFICACION (CLASIFICAR-DIVISIONES-UNINORTE-SNIES)
+2026-12-01 00:29:09 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:33 [INFO]   Log de la herramienta: Scripts/CLASIFICAR-DIVISIONES-UNINORTE-SNIES/Logs/pipeline_2026-12-01_05-29-10.log
+2026-12-01 00:29:33 [INFO]   ┌─ inicio del log de CLASIFICACION (CLASIFICAR-DIVISIONES-UNINORTE-SNIES)
+2026-12-01 05:29:10 [INFO] Iniciando pipeline (1 archivo(s)): Programas.xlsx
+2026-12-01 05:29:10 [DEBUG] Pesos: Capa 1 0.50 | Capa 2 0.25 | Capa 3 0.25 | UMBRAL_MEDIA 0.35
+2026-12-01 05:29:10 [DEBUG] Catalogo de divisiones: 9 divisiones + OTRO
+2026-12-01 05:29:10 [INFO] Validacion de referencias: OK
+2026-12-01 05:29:10 [INFO] Validacion de diccionarios: OK
+2026-12-01 05:29:10 [INFO] Diccionario: huella c5d2e25a197f (4,967 overrides, 6,526 reglas NBC, 56 NBC, 105 CINE, 241 keywords)
+2026-12-01 05:29:11 [DEBUG] ProgramasUN.xlsx cargado: 357 programas
+2026-12-01 05:29:11 [DEBUG] Diccionario SNIES->Division: 357 entradas
+2026-12-01 05:29:11 [DEBUG] Nombre map inicial: 259 nombres desde ProgramasUN.xlsx + 4923 desde NOMBRE_DIVISION_OVERRIDE
+2026-12-01 05:29:11 [INFO] Retroalimentacion: 32,213 entradas previas
+2026-12-01 05:29:11 [DEBUG] SNIES map total tras retroalimentacion: 32,213 entradas
+
+────────────────────────────────────────────────────────────
+2026-12-01 05:29:11 [INFO] [1/1] Procesando: Programas.xlsx
+2026-12-01 05:29:11 [INFO]   Cargando Excel...
+2026-12-01 05:29:13 [INFO]   Cargado: 9,116 filas
+2026-12-01 05:29:13 [DEBUG]   Capa 2 para programas sin SNIES conocido: +2,701 nombres verificados
+2026-12-01 05:29:13 [DEBUG]   Pre-normalizando columnas...
+2026-12-01 05:29:13 [DEBUG]   Pre-normalizacion completada en 0.1s
+2026-12-01 05:29:13 [DEBUG]   9,116 registros -> 9,116 combinaciones unicas (100.0%). Clasificando...
+2026-12-01 05:29:17 [DEBUG]   Clasificacion completada: 9,116 registros en 3.8s
+2026-12-01 05:29:17 [DEBUG]   Refinamiento: 21 BAJA, 110 MEDIA
+2026-12-01 05:29:17 [DEBUG]     Consenso: 154 grupos con dominancia >= 90%
+2026-12-01 05:29:17 [DEBUG]     Keywords profundo: 14 registros a evaluar
+2026-12-01 05:29:17 [DEBUG]     Keywords: substring completado (241 keywords)
+2026-12-01 05:29:17 [DEBUG]     Prefijos: 2 registros sin match por substring (2 nombres distintos)
+2026-12-01 05:29:17 [DEBUG]     Capa 3 sin SNIES conocido: 21 registros BAJA (5 cambian de division)
+2026-12-01 05:29:17 [INFO]   Refinamiento completado: 21 mejorados (7 consenso, 14 keywords; BAJA: 21 -> 0, MEDIA: 110 -> 124)
+2026-12-01 05:29:17 [INFO]   Override por nombre: 2,964 registros coinciden (1,426 de 4,967 nombres; 51 por nombre con caracteres danados, truncado o con otro orden de palabras equivalente a un override); 0 cambian de division
+2026-12-01 05:29:17 [DEBUG]   Division fija por SNIES (ProgramasUN.xlsx): 144 registros (144 SNIES); 0 cambian de division
+2026-12-01 05:29:17 [INFO]   La clasificacion final cambia la division guardada de 8 SNIES: se reclasifica con ella para que el resultado quede definitivo
+2026-12-01 05:29:23 [INFO]   Reclasificacion completada en 5.8s
+2026-12-01 05:29:23 [INFO]   Resumen: 9,116 registros
+2026-12-01 05:29:23 [INFO]   Origen de la division:
+2026-12-01 05:29:23 [INFO]     Fija por ProgramasUN                                               144  (  1.6%)
+2026-12-01 05:29:23 [INFO]     Fija por Programas.xlsx (mismo SNIES)                                0  (  0.0%)
+2026-12-01 05:29:23 [INFO]     Override por nombre                                              2,931  ( 32.2%)
+2026-12-01 05:29:23 [INFO]     Votacion con SNIES conocido (retroalimentacion)                  5,918  ( 64.9%)  [ALTA 5,918, MEDIA 0, BAJA 0]
+2026-12-01 05:29:23 [INFO]     Votacion sin SNIES conocido (nombre + NBC/CINE)                    123  (  1.3%)  [ALTA 7, MEDIA 116, BAJA 0]
+2026-12-01 05:29:23 [INFO]     Nombre registrado en la retroalimentacion (division fija)            0  (  0.0%)
+2026-12-01 05:29:23 [INFO]     Nombre nuevo de un SNIES registrado (votacion sin Capa 1)            0  (  0.0%)
+2026-12-01 05:29:23 [INFO]   Requieren revision                                                     0  (  0.0%)
+2026-12-01 05:29:23 [INFO] Distribucion por division:
+2026-12-01 05:29:23 [INFO]   INGENIERIAS                                                1,954 ( 21.4%)
+2026-12-01 05:29:23 [INFO]   ESCUELA DE NEGOCIOS                                        1,761 ( 19.3%)
+2026-12-01 05:29:23 [INFO]   CIENCIAS DE LA SALUD                                       1,580 ( 17.3%)
+2026-12-01 05:29:23 [INFO]   DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES     1,474 ( 16.2%)
+2026-12-01 05:29:23 [INFO]   HUMANIDADES, ARTES Y CIENCIAS SOCIALES                       947 ( 10.4%)
+2026-12-01 05:29:23 [INFO]   INSTITUTO DE EDUCACION                                       618 (  6.8%)
+2026-12-01 05:29:23 [INFO]   CIENCIAS BASICAS                                             389 (  4.3%)
+2026-12-01 05:29:23 [INFO]   OTRO                                                         166 (  1.8%)
+2026-12-01 05:29:23 [INFO]   ESCUELA DE ARQUITECTURA, URBANISMO Y DISEÑO                  162 (  1.8%)
+2026-12-01 05:29:23 [INFO]   INSTITUTO DE IDIOMAS                                          65 (  0.7%)
+2026-12-01 05:29:23 [INFO]   Sin salida anterior para comparar (primera ejecucion de este archivo)
+2026-12-01 05:29:23 [INFO]   Guardando Excel (9,116 filas, puede tardar)...
+2026-12-01 05:29:32 [INFO]   Integridad verificada: valores y tipos originales intactos (4.0s)
+2026-12-01 05:29:32 [INFO] Guardado con formato: ~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/CLASIFICAR-DIVISIONES-UNINORTE-SNIES/Salidas/Programas.xlsx
+2026-12-01 05:29:32 [INFO]   Revision: 0 programas (0 registros) -> ~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/CLASIFICAR-DIVISIONES-UNINORTE-SNIES/Revision/Revision Programas.xlsx
+2026-12-01 05:29:32 [DEBUG] Procesado en 20.9s
+2026-12-01 05:29:32 [INFO] ✔ Programas.xlsx: 9,116 registros · 0 programas por revisar · sin salida anterior comparable · integridad verificada · 20.9s
+2026-12-01 05:29:32 [DEBUG]   SNIES map enriquecido con Programas.xlsx: +131 nuevos (123 solo por votacion), 0 actualizados por su clasificacion final (total: 32,344)
+2026-12-01 05:29:32 [DEBUG]   Nombre map enriquecido: +2750 nombres (total: 7932 nombres)
+2026-12-01 05:29:32 [INFO] Division por SNIES verificada en 9,116 SNIES: un mismo nombre tiene una sola division en todos los archivos
+2026-12-01 05:29:32 [INFO] Nombres equivalentes por orden de palabras verificados: 171 grupos con una sola division
+2026-12-01 05:29:33 [DEBUG]   Copia de seguridad: ~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/CLASIFICAR-DIVISIONES-UNINORTE-SNIES/Retroalimentacion/retroalimentacion_20261201_052933.json.bak
+2026-12-01 05:29:33 [INFO] Retroalimentacion guardada: 32,221 entradas totales (+8 nuevas)
+2026-12-01 05:29:33 [INFO]   Procedencia: HISTORICO 19,041, OVERRIDE 12,823, PROGRAMAS_UN 357
+2026-12-01 05:29:33 [INFO]   123 programa(s) de Programas.xlsx clasificados solo por votacion (sin SNIES verificado) no se guardan: se reevaluan en cada ejecucion hasta que un override los fije
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Archivo                                           Registros      UN  PROGR.  OVERR.   SNIES   NUEVO  REGIS.  N.NOMB  REVISAR  Tiempo
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Programas.xlsx                                        9,116    1.6%    0.0%   32.2%   64.9%    1.3%    0.0%    0.0%        0   20.9s
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Origen de la division (% de registros; prioridad: UN > PROGR. > OVERR. > votacion, salvo en los parquets los nombres antiguos del programa (con override propio, REGIS. o N.NOMB), que conservan su division):
+    UN      fija por ProgramasUN
+    PROGR.  fija por la clasificacion final de Programas.xlsx para el mismo SNIES (solo parquets)
+    OVERR.  override por nombre (NOMBRE_DIVISION_OVERRIDE; exacto, con caracteres danados o truncado equivalente)
+    SNIES   votacion con SNIES conocido (retroalimentacion.json)
+    NUEVO   votacion sin SNIES conocido: nombre parecido + NBC/CINE (programas nuevos)
+    REGIS.  nombre ya registrado en la retroalimentacion: conserva su division (solo parquets)
+    N.NOMB  nombre nuevo de un SNIES registrado (programa renombrado): votacion sin la Capa 1
+  REVISAR = registros con REQUIERE_REVISION=VERDADERO
+2026-12-01 05:29:33 [INFO] Listas de revision (1 archivo(s), 0 programas por revisar) en: ~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/CLASIFICAR-DIVISIONES-UNINORTE-SNIES/Revision
+
+2026-12-01 05:29:33 [INFO] Archivos de salida en: ~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/CLASIFICAR-DIVISIONES-UNINORTE-SNIES/Salidas
+2026-12-01 05:29:33 [INFO] Log de la ejecucion: ~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/CLASIFICAR-DIVISIONES-UNINORTE-SNIES/Logs/pipeline_2026-12-01_05-29-10.log
+2026-12-01 05:29:33 [INFO] COMPLETADO en 23.3s: 1/1 archivos OK
+  └─ fin del log de CLASIFICACION (CLASIFICAR-DIVISIONES-UNINORTE-SNIES)
+2026-12-01 00:29:33 [INFO]   Salida de error de la herramienta:
+~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/CLASIFICAR-DIVISIONES-UNINORTE-SNIES/Scripts/pipeline_divisiones.py:150: Pandas4Warning: The default engine for reading 'xlsx' files will change from 'openpyxl' to 'calamine' in a future version. Pass engine='openpyxl' (or set the 'io.excel.xlsx.reader' option) to keep the current engine and silence this warning.
+  df = pd.read_excel(path, dtype=object, keep_default_na=False)
+~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/CLASIFICAR-DIVISIONES-UNINORTE-SNIES/Scripts/pipeline_divisiones.py:150: Pandas4Warning: The default engine for reading 'xlsx' files will change from 'openpyxl' to 'calamine' in a future version. Pass engine='openpyxl' (or set the 'io.excel.xlsx.reader' option) to keep the current engine and silence this warning.
+  df = pd.read_excel(path, dtype=object, keep_default_na=False)
+2026-12-01 00:29:33 [INFO]   CLASIFICACION (CLASIFICAR-DIVISIONES-UNINORTE-SNIES) completado en 24.0s.
+2026-12-01 00:29:33 [INFO]   Retroalimentación del clasificador: 18.9 MB (aviso desde 40 MB)
+2026-12-01 00:29:33 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:33 [INFO] 4. VALIDACION DEL ARCHIVO PROCESADO
+2026-12-01 00:29:33 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:37 [INFO]   Filtros del portal verificados: ESTADO_INSTITUCION=ACTIVA · ESTADO_PROGRAMA=ACTIVO · NIVEL_ACADEMICO=POSGRADO
+2026-12-01 00:29:37 [INFO]   Continuidad: 9,116 programas frente a 9,084 de la ejecución del 2026-11-23 (+0.4%)
+2026-12-01 00:29:37 [INFO]   Programas activos: 9,116 · columnas: 41 · requieren revisión: 0 (lista: Scripts/CLASIFICAR-DIVISIONES-UNINORTE-SNIES/Revision/Revision Programas.xlsx)
+2026-12-01 00:29:37 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:37 [INFO] 5. DETECCION DE NOVEDADES
+2026-12-01 00:29:37 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:37 [INFO]   Ejecución anterior: 2026-11-23 (9,084 programas, desde el histórico)
+2026-12-01 00:29:37 [INFO]   Nuevos: 35 (reactivados: 0) · Modificados: 13 programas con 21 cambios · Inactivos: 3
+2026-12-01 00:29:37 [INFO]     NUMERO DE CREDITOS: 13
+2026-12-01 00:29:37 [INFO]     NUMERO DE PERIODOS: 5
+2026-12-01 00:29:37 [INFO]     MODALIDAD: 3
+2026-12-01 00:29:37 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:37 [INFO] 6. GUARDADO
+2026-12-01 00:29:37 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:38 [INFO]   Historico/Historico Programas Activos 2026.parquet: +9,116 registros (histórico: 41 ejecuciones)
+2026-12-01 00:29:38 [INFO]   Novedades/Nuevos.parquet: +35 · 1,273 registros acumulados
+2026-12-01 00:29:38 [INFO]   Novedades/Modificados.parquet: +13 · 6,614 registros acumulados
+2026-12-01 00:29:38 [INFO]   Novedades/Inactivos.parquet: +3 · 536 registros acumulados
+2026-12-01 00:29:38 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:38 [INFO] 7. DASHBOARD
+2026-12-01 00:29:38 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:41 [INFO]   Generando datos del Dashboard...
+2026-12-01 00:29:41 [INFO]   docs/data/comun.js: 0.02 MB
+2026-12-01 00:29:41 [INFO]   docs/data/activos.js: 0.97 MB
+2026-12-01 00:29:41 [INFO]   docs/data/nuevos.js: 0.29 MB
+2026-12-01 00:29:41 [INFO]   docs/data/modificados.js: 1.51 MB
+2026-12-01 00:29:41 [INFO]   docs/data/inactivos.js: 0.14 MB
+2026-12-01 00:29:41 [INFO]   Páginas del Dashboard: index, nuevos, modificados e inactivos
+2026-12-01 00:29:41 [INFO]   Última ejecución: 2026-12-01 · KPIs: {'activos': 9116, 'fecha_activos': '2026-12-01', 'nuevos': 35, 'modificados': 13, 'inactivos': 3}
+2026-12-01 00:29:41 [INFO]   Dashboard generado OK
+2026-12-01 00:29:41 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:41 [INFO] 8. CORREO
+2026-12-01 00:29:41 [INFO] ──────────────────────────────────────────────────────────────────────
+2026-12-01 00:29:41 [INFO] Conectando a smtp.gmail.com:587...
+2026-12-01 00:29:41 [WARNING] Falla transitoria de la conexión SMTP (SMTPServerDisconnected: Connection unexpectedly closed); intento 1 de 3. Se reintenta en 5 s.
+2026-12-01 00:29:46 [WARNING] Falla transitoria de la conexión SMTP (SMTPServerDisconnected: Connection unexpectedly closed); intento 2 de 3. Se reintenta en 15 s.
+2026-12-01 00:30:02 [ERROR] FALLA EN CORREO: Connection unexpectedly closed
+Traceback (most recent call last):
+  File "~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/run_snies.py", line 896, in main
+    enviar_reporte({"posgrado": resultados}, fecha)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/send_report.py", line 674, in enviar_reporte
+    rechazados = _registrar_rechazados(destinatarios, _enviar(msg, remitente, clave, destinatarios))
+                                                      ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/send_report.py", line 631, in _enviar
+    with _conectar(remitente, clave) as servidor:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/send_report.py", line 607, in _conectar
+    servidor.login(remitente, clave)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/smtplib.py", line 751, in login
+    (code, resp) = self.auth(
+                   ~~~~~~~~~^
+        authmethod, getattr(self, method_name),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        initial_response_ok=initial_response_ok)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/smtplib.py", line 649, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/smtplib.py", line 439, in docmd
+    return self.getreply()
+           ~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/smtplib.py", line 412, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
+2026-12-01 00:30:02 [WARNING] Falla transitoria de la conexión SMTP (SMTPServerDisconnected: Connection unexpectedly closed); intento 1 de 3. Se reintenta en 5 s.
+2026-12-01 00:30:07 [WARNING] Falla transitoria de la conexión SMTP (SMTPServerDisconnected: Connection unexpectedly closed); intento 2 de 3. Se reintenta en 15 s.
+2026-12-01 00:30:22 [ERROR] No se pudo enviar la alerta técnica.
+Traceback (most recent call last):
+  File "~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/run_snies.py", line 896, in main
+    enviar_reporte({"posgrado": resultados}, fecha)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/send_report.py", line 674, in enviar_reporte
+    rechazados = _registrar_rechazados(destinatarios, _enviar(msg, remitente, clave, destinatarios))
+                                                      ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/send_report.py", line 631, in _enviar
+    with _conectar(remitente, clave) as servidor:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/send_report.py", line 607, in _conectar
+    servidor.login(remitente, clave)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/smtplib.py", line 751, in login
+    (code, resp) = self.auth(
+                   ~~~~~~~~~^
+        authmethod, getattr(self, method_name),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        initial_response_ok=initial_response_ok)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/smtplib.py", line 649, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/smtplib.py", line 439, in docmd
+    return self.getreply()
+           ~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/smtplib.py", line 412, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/run_snies.py", line 903, in main
+    enviar_alerta_falla(fecha, "CORREO", f"{type(exc).__name__}: {exc}", log_path)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/send_report.py", line 727, in enviar_alerta_falla
+    _enviar(msg, remitente, clave, [remitente])
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/send_report.py", line 631, in _enviar
+    with _conectar(remitente, clave) as servidor:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "~/work/MONITOR-SNIES-POSGRADO/MONITOR-SNIES-POSGRADO/Scripts/send_report.py", line 607, in _conectar
+    servidor.login(remitente, clave)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/smtplib.py", line 751, in login
+    (code, resp) = self.auth(
+                   ~~~~~~~~~^
+        authmethod, getattr(self, method_name),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        initial_response_ok=initial_response_ok)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/smtplib.py", line 649, in auth
+    (code, resp) = self.docmd("AUTH", mechanism + " " + response)
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/smtplib.py", line 439, in docmd
+    return self.getreply()
+           ~~~~~~~~~~~~~^^
+  File "/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/smtplib.py", line 412, in getreply
+    raise SMTPServerDisconnected("Connection unexpectedly closed")
+smtplib.SMTPServerDisconnected: Connection unexpectedly closed
+2026-12-01 00:30:22 [INFO] EJECUCION TERMINADA CON ERRORES (datos y Dashboard actualizados; correo no enviado)
