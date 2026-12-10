@@ -9881,7 +9881,7 @@
     "origen": "HISTORICO",
     "detalle": null,
     "fecha": null,
-    "nombre": "especializaci¿n interdisciplinaria en salud familiar integral",
+    "nombre": "especializacion interdisciplinaria en salud familiar integral",
     "nombres": {
       "especializaci¿n interdisciplinaria en salud familiar integral": {
         "division": "CIENCIAS DE LA SALUD",
@@ -12145,7 +12145,7 @@
     "origen": "HISTORICO",
     "detalle": null,
     "fecha": null,
-    "nombre": "maestr¿a en ingenier¿a transporte",
+    "nombre": "maestria en ingenieria transporte",
     "nombres": {
       "maestr¿a en ingenier¿a transporte": {
         "division": "INGENIERIAS",
@@ -12181,7 +12181,7 @@
     "origen": "OVERRIDE",
     "detalle": "maestr¿a en lingu¿stica",
     "fecha": null,
-    "nombre": "maestr¿a en lingu¿stica",
+    "nombre": "maestria en linguistica",
     "nombres": {
       "maestr¿a en lingu¿stica": {
         "division": "INSTITUTO DE IDIOMAS",
@@ -12217,7 +12217,7 @@
     "origen": "OVERRIDE",
     "detalle": "maestr¿a en salud y producci¿n animal",
     "fecha": null,
-    "nombre": "maestr¿a en salud y producci¿n animal",
+    "nombre": "maestria en salud y produccion animal",
     "nombres": {
       "maestr¿a en salud y producci¿n animal": {
         "division": "OTRO",
@@ -13534,7 +13534,7 @@
     "origen": "HISTORICO",
     "detalle": null,
     "fecha": null,
-    "nombre": "maestria en genero area mujer y desarrollo",
+    "nombre": "maestria en estudios de genero",
     "nombres": {
       "maestria en genero area mujer y desarrollo": {
         "division": "HUMANIDADES, ARTES Y CIENCIAS SOCIALES",
@@ -15842,7 +15842,7 @@
     "origen": "HISTORICO",
     "detalle": null,
     "fecha": null,
-    "nombre": "especializaci¿n en planeacion urbano regional",
+    "nombre": "especializacion en planeacion urbano regional",
     "nombres": {
       "especializaci¿n en planeacion urbano regional": {
         "division": "ESCUELA DE ARQUITECTURA, URBANISMO Y DISEÑO",
@@ -17241,7 +17241,7 @@
     "origen": "OVERRIDE",
     "detalle": "maestr¿a en ingenier¿a ingenier¿a qu¿mica",
     "fecha": null,
-    "nombre": "maestr¿a en ingenier¿a ingenier¿a qu¿mica",
+    "nombre": "maestria en ingenieria ingenieria quimica",
     "nombres": {
       "maestr¿a en ingenier¿a ingenier¿a qu¿mica": {
         "division": "INGENIERIAS",
@@ -19619,7 +19619,7 @@
     "origen": "OVERRIDE",
     "detalle": "maestr¿a en ingenier¿a ingenier¿a qu¿mica",
     "fecha": null,
-    "nombre": "maestr¿a en ingenier¿a ingenier¿a qu¿mica",
+    "nombre": "maestria en ingenieria ingenieria quimica",
     "nombres": {
       "maestr¿a en ingenier¿a ingenier¿a qu¿mica": {
         "division": "INGENIERIAS",
@@ -177349,10 +177349,10 @@
     }
   },
   "116436": {
-    "division": "ESCUELA DE NEGOCIOS",
-    "origen": "HISTORICO",
-    "detalle": null,
-    "fecha": null,
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en analitica de datos para contabilidad y auditoria",
+    "fecha": "2026-12-10",
     "nombre": "maestria en analitica de datos para contabilidad y auditoria",
     "nombres": {
       "maestria en analitica de datos para contabilidad y auditoria": {
@@ -349308,8 +349308,8 @@
   },
   "119584": {
     "division": "HUMANIDADES, ARTES Y CIENCIAS SOCIALES",
-    "origen": "HISTORICO",
-    "detalle": null,
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en comunicacion y periodismo con inteligencia artificial",
     "fecha": null,
     "nombre": "especializacion en comunicacion y periodismo con inteligencia artificial",
     "nombres": {
@@ -680766,15 +680766,148 @@
     "fecha": "2026-12-01",
     "nombre": "especializacion en practicas corporales expandidas"
   },
+  "120005": {
+    "division": "DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en planeacion y gestion del desarrollo territorial",
+    "fecha": "2026-12-10",
+    "nombre": "especializacion en planeacion y gestion del desarrollo territorial"
+  },
+  "119762": {
+    "division": "CIENCIAS BASICAS",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en ciencias animales",
+    "fecha": "2026-12-10",
+    "nombre": "maestria en ciencias animales"
+  },
+  "55122": {
+    "division": "OTRO",
+    "origen": "OVERRIDE",
+    "detalle": "doctorado en agroecologia",
+    "fecha": "2026-12-10",
+    "nombre": "doctorado en agroecologia"
+  },
+  "120026": {
+    "division": "CIENCIAS DE LA SALUD",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en seguridad y salud en el trabajo",
+    "fecha": "2026-12-10",
+    "nombre": "especializacion en seguridad y salud en el trabajo"
+  },
+  "119991": {
+    "division": "CIENCIAS BASICAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en biotecnologia",
+    "fecha": "2026-12-10",
+    "nombre": "especializacion en biotecnologia"
+  },
+  "120001": {
+    "division": "CIENCIAS BASICAS",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en biotecnologia",
+    "fecha": "2026-12-10",
+    "nombre": "maestria en biotecnologia"
+  },
+  "119719": {
+    "division": "HUMANIDADES, ARTES Y CIENCIAS SOCIALES",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en psicologia clinica",
+    "fecha": "2026-12-10",
+    "nombre": "maestria en psicologia clinica"
+  },
+  "120039": {
+    "division": "DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en regulacion de energias renovables y eficiencia energetica",
+    "fecha": "2026-12-10",
+    "nombre": "especializacion en regulacion de energias renovables y eficiencia energetica"
+  },
+  "120030": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en analitica de datos e inteligencia de negocios",
+    "fecha": "2026-12-10",
+    "nombre": "especializacion en analitica de datos e inteligencia de negocios"
+  },
+  "120031": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en analitica de datos e inteligencia de negocios",
+    "fecha": "2026-12-10",
+    "nombre": "especializacion en analitica de datos e inteligencia de negocios"
+  },
+  "120043": {
+    "division": "HUMANIDADES, ARTES Y CIENCIAS SOCIALES",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en intervencion psicosocial",
+    "fecha": "2026-12-10",
+    "nombre": "especializacion en intervencion psicosocial"
+  },
+  "120027": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en gerencia de proyectos de tecnologias de la informacion",
+    "fecha": "2026-12-10",
+    "nombre": "especializacion en gerencia de proyectos de tecnologias de la informacion"
+  },
+  "115798": {
+    "division": "CIENCIAS DE LA SALUD",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en seguridad y salud en el trabajo",
+    "fecha": "2026-12-10",
+    "nombre": "especializacion en seguridad y salud en el trabajo"
+  },
+  "119976": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en gerencia de proyectos",
+    "fecha": "2026-12-10",
+    "nombre": "especializacion en gerencia de proyectos"
+  },
+  "119975": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en gerencia de proyectos",
+    "fecha": "2026-12-10",
+    "nombre": "especializacion en gerencia de proyectos"
+  },
+  "119977": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "doctorado en desarrollo sostenible",
+    "fecha": "2026-12-10",
+    "nombre": "doctorado en desarrollo sostenible"
+  },
+  "119978": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "doctorado en desarrollo sostenible",
+    "fecha": "2026-12-10",
+    "nombre": "doctorado en desarrollo sostenible"
+  },
+  "119971": {
+    "division": "DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en cooperacion internacional",
+    "fecha": "2026-12-10",
+    "nombre": "maestria en cooperacion internacional"
+  },
+  "119972": {
+    "division": "DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en cooperacion internacional",
+    "fecha": "2026-12-10",
+    "nombre": "maestria en cooperacion internacional"
+  },
   "_meta": {
-    "count": 32221,
+    "count": 32240,
     "formato": 4,
     "registro_nombres": true,
     "origenes": {
       "PROGRAMAS_UN": 357,
-      "OVERRIDE": 12823,
-      "HISTORICO": 19041
+      "OVERRIDE": 12844,
+      "HISTORICO": 19039
     },
-    "diccionario": "c5d2e25a197f"
+    "diccionario": "d7262d651307"
   }
 }
