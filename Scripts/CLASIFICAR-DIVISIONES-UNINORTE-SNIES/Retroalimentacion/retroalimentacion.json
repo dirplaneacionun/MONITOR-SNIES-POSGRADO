@@ -122357,10 +122357,10 @@
     }
   },
   "109210": {
-    "division": "INSTITUTO DE EDUCACION",
-    "origen": "HISTORICO",
-    "detalle": null,
-    "fecha": null,
+    "division": "HUMANIDADES, ARTES Y CIENCIAS SOCIALES",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en estudios sociales y educacion para la paz",
+    "fecha": "2026-12-17",
     "nombre": "maestria en estudios sociales y educacion para la paz",
     "nombres": {
       "maestria en estudios sociales y educacion para la paz": {
@@ -454053,7 +454053,7 @@
     "origen": "HISTORICO",
     "detalle": null,
     "fecha": null,
-    "nombre": "maestria en ingenieria biomedica",
+    "nombre": "maestria en tecnologias para la salud",
     "nombres": {
       "maestria en ingenieria biomedica": {
         "division": "INGENIERIAS",
@@ -680899,15 +680899,92 @@
     "fecha": "2026-12-10",
     "nombre": "maestria en cooperacion internacional"
   },
+  "4133": {
+    "division": "ESCUELA DE NEGOCIOS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en diseno de sistemas de auditoria",
+    "fecha": "2026-12-17",
+    "nombre": "especializacion en diseno de sistemas de auditoria"
+  },
+  "119996": {
+    "division": "HUMANIDADES, ARTES Y CIENCIAS SOCIALES",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en toma de decisiones y neurociencias del consumidor",
+    "fecha": "2026-12-17",
+    "nombre": "maestria en toma de decisiones y neurociencias del consumidor"
+  },
+  "120000": {
+    "division": "CIENCIAS BASICAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en ciencias de los datos y analitica",
+    "fecha": "2026-12-17",
+    "nombre": "especializacion en ciencias de los datos y analitica"
+  },
+  "119999": {
+    "division": "CIENCIAS BASICAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en ciencias de los datos y analitica",
+    "fecha": "2026-12-17",
+    "nombre": "especializacion en ciencias de los datos y analitica"
+  },
+  "119755": {
+    "division": "HUMANIDADES, ARTES Y CIENCIAS SOCIALES",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en produccion audiovisual asistida por inteligencia artificial",
+    "fecha": "2026-12-17",
+    "nombre": "especializacion en produccion audiovisual asistida por inteligencia artificial"
+  },
+  "120008": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en experiencias digitales asistidas por inteligencia artificial",
+    "fecha": "2026-12-17",
+    "nombre": "especializacion en experiencias digitales asistidas por inteligencia artificial"
+  },
+  "120042": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en ciudades inteligentes",
+    "fecha": "2026-12-17",
+    "nombre": "especializacion en ciudades inteligentes"
+  },
+  "119998": {
+    "division": "OTRO",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en food design",
+    "fecha": "2026-12-17",
+    "nombre": "especializacion en food design"
+  },
+  "120061": {
+    "division": "INGENIERIAS",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en gerencia de proyectos",
+    "fecha": "2026-12-17",
+    "nombre": "especializacion en gerencia de proyectos"
+  },
+  "120045": {
+    "division": "DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en tributacion internacional y gestion aduanera",
+    "fecha": "2026-12-17",
+    "nombre": "maestria en tributacion internacional y gestion aduanera"
+  },
+  "120044": {
+    "division": "DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en tributacion internacional y gestion aduanera",
+    "fecha": "2026-12-17",
+    "nombre": "maestria en tributacion internacional y gestion aduanera"
+  },
   "_meta": {
-    "count": 32240,
+    "count": 32251,
     "formato": 4,
     "registro_nombres": true,
     "origenes": {
       "PROGRAMAS_UN": 357,
-      "OVERRIDE": 12844,
-      "HISTORICO": 19039
+      "OVERRIDE": 12856,
+      "HISTORICO": 19038
     },
-    "diccionario": "d7262d651307"
+    "diccionario": "2bbf46617463"
   }
 }
