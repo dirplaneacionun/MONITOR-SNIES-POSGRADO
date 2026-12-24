@@ -680976,13 +680976,27 @@
     "fecha": "2026-12-17",
     "nombre": "maestria en tributacion internacional y gestion aduanera"
   },
+  "120085": {
+    "division": "DERECHO, CIENCIA POLITICA Y RELACIONES INTERNACIONALES",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en planeacion territorial",
+    "fecha": "2026-12-24",
+    "nombre": "maestria en planeacion territorial"
+  },
+  "120097": {
+    "division": "ESCUELA DE NEGOCIOS",
+    "origen": "OVERRIDE",
+    "detalle": "maestria en gerencia financiera y tributaria",
+    "fecha": "2026-12-24",
+    "nombre": "maestria en gerencia financiera y tributaria"
+  },
   "_meta": {
-    "count": 32251,
+    "count": 32253,
     "formato": 4,
     "registro_nombres": true,
     "origenes": {
       "PROGRAMAS_UN": 357,
-      "OVERRIDE": 12856,
+      "OVERRIDE": 12858,
       "HISTORICO": 19038
     },
     "diccionario": "2bbf46617463"
