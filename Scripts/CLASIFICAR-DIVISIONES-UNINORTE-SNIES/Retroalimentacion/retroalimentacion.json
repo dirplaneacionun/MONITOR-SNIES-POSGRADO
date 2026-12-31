@@ -680990,13 +680990,27 @@
     "fecha": "2026-12-24",
     "nombre": "maestria en gerencia financiera y tributaria"
   },
+  "120174": {
+    "division": "OTRO",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en etologia y bienestar animal",
+    "fecha": "2026-12-31",
+    "nombre": "especializacion en etologia y bienestar animal"
+  },
+  "120172": {
+    "division": "CIENCIAS DE LA SALUD",
+    "origen": "OVERRIDE",
+    "detalle": "especializacion en gerencia de la calidad en salud",
+    "fecha": "2026-12-31",
+    "nombre": "especializacion en gerencia de la calidad en salud"
+  },
   "_meta": {
-    "count": 32253,
+    "count": 32255,
     "formato": 4,
     "registro_nombres": true,
     "origenes": {
       "PROGRAMAS_UN": 357,
-      "OVERRIDE": 12858,
+      "OVERRIDE": 12860,
       "HISTORICO": 19038
     },
     "diccionario": "2bbf46617463"
