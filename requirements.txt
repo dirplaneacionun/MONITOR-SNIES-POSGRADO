@@ -46,7 +46,7 @@ attrs==26.1.0                 # trio
 outcome==1.3.0.post0          # trio
 sniffio==1.3.1                # trio
 sortedcontainers==2.4.0       # trio
-idna==3.20                    # trio, requests
+idna==3.22                    # trio, requests
 wsproto==1.3.2                # trio-websocket
 h11==0.16.0                   # wsproto
 PySocks==1.7.1                # urllib3 (selenium)
